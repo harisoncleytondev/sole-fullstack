@@ -175,19 +175,15 @@ export default function Home() {
         </div>
       </motion.div>
 
-      <motion.footer
+      <footer
         className="min-w-full p-4 text-center text-bg font-inter font-semibold"
         style={{
           background: 'linear-gradient(90deg, #4b7b7d 0%, #698cbf 100%)',
         }}
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.6 }}
       >
         &copy; {new Date().getFullYear()}{' '}
         <span className="text-extra">Sole</span>. {getTextByKey('footer')}.
-      </motion.footer>
+      </footer>
     </>
   );
 }
